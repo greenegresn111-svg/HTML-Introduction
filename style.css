@@ -1,0 +1,67 @@
+body {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    background: linear-gradient(180deg, #f7f9fc 0%, #edf2f7 100%);
+    color: #1f2937;
+    font-family: "Book Antiqua";
+}
+
+h1 {
+    text-align: center;
+    letter-spacing: 0.5px;
+    padding: 350px 350px 500px 350px;
+    color: #0f172a;
+    animation: appear linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+}
+
+p {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-left: 5px solid #3b82f6;
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 0 0 20px 0;
+    line-height: 1.8;
+    font-size: 1.05rem;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+
+    animation: appear linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+}
+
+.image {
+    text-align: center;
+    margin: 0 0 20px 0;
+    animation: appear linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+}
+
+.image img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.jump_Button {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #0077cc;
+    color: white;
+    border-radius: 8px;
+}
+
+@keyframes appear{
+    from {
+        opacity: 0;
+        scale: 0.5;
+    }
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
