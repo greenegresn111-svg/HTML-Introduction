@@ -2,6 +2,7 @@ body {
     max-width: 900px;
     margin: 0 auto;
     padding: 40px 24px;
+    padding-bottom: 150px;
     background: linear-gradient(180deg, #f7f9fc 0%, #edf2f7 100%);
     color: #1f2937;
     font-family: "Book Antiqua";
@@ -10,8 +11,63 @@ body {
 h1 {
     text-align: center;
     letter-spacing: 0.5px;
-    padding: 350px 350px 500px 350px;
+    padding: 350px 300px 350px 300px;
     color: #0f172a;
+    animation: appear linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+}
+
+h2 {
+    animation: appear linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+}
+
+h3 {
+    animation: appear linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+}
+
+h4 {
+    text-align: center;
+    font-size: 20px;
+    margin: 20px 0 10px 0;
+    animation: disappear linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 60%;
+    
+    opacity: 0;
+}
+
+.content {
+    animation: appear linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+}
+
+#hobbies {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-left: 5px solid #3b82f6;
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 0 0 20px 0;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+
+    animation: appear linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+}
+
+#goals {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-left: 5px solid #3b82f6;
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 0 0 20px 0;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+
     animation: appear linear;
         animation-timeline: view();
         animation-range: entry 0% cover 40%;
@@ -43,8 +99,8 @@ p {
 .image img {
     display: block;
     margin: 0 auto;
-    max-width: 100%;
-    height: auto;
+    max-width: 350px;
+    height: 200px;
 }
 
 .jump_Button {
@@ -53,6 +109,7 @@ p {
     background: #0077cc;
     color: white;
     border-radius: 8px;
+    text-decoration: none;
 }
 
 @keyframes appear{
@@ -63,5 +120,16 @@ p {
     to {
         opacity: 1;
         scale: 1;
+    }
+}
+
+@keyframes disappear{
+    from {
+        opacity: 1;
+        scale: 1;
+    }
+    to {
+        opacity: 0;
+        scale: 0.5;
     }
 }
