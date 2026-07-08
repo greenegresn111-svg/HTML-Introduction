@@ -112,6 +112,10 @@ p {
     text-decoration: none;
 }
 
+.jump_Button:hover {
+    background-color: #005fa3;
+}
+
 @keyframes appear{
     from {
         opacity: 0;
