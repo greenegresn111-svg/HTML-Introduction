@@ -15,19 +15,19 @@ h1 {
     color: #0f172a;
     animation: appear linear;
         animation-timeline: view();
-        animation-range: entry 0% cover 40%;
+        animation-range: entry 0% cover 30%;
 }
 
 h2 {
     animation: appear linear;
         animation-timeline: view();
-        animation-range: entry 0% cover 40%;
+        animation-range: entry 0% cover 30%;
 }
 
 h3 {
     animation: appear linear;
         animation-timeline: view();
-        animation-range: entry 0% cover 40%;
+        animation-range: entry 0% cover 30%;
 }
 
 h4 {
@@ -44,7 +44,7 @@ h4 {
 .content {
     animation: appear linear;
         animation-timeline: view();
-        animation-range: entry 0% cover 40%;
+        animation-range: entry 0% cover 30%;
 }
 
 #hobbies {
@@ -57,7 +57,7 @@ h4 {
 
     animation: appear linear;
         animation-timeline: view();
-        animation-range: entry 0% cover 40%;
+        animation-range: entry 0% cover 30%;
 }
 
 #goals {
@@ -70,7 +70,7 @@ h4 {
 
     animation: appear linear;
         animation-timeline: view();
-        animation-range: entry 0% cover 40%;
+        animation-range: entry 0% cover 30%;
 }
 
 p {
@@ -85,7 +85,7 @@ p {
 
     animation: appear linear;
         animation-timeline: view();
-        animation-range: entry 0% cover 40%;
+        animation-range: entry 0% cover 30%;
 }
 
 .image {
@@ -114,6 +114,19 @@ p {
 
 .jump_Button:hover {
     background-color: #005fa3;
+}
+
+#toggle_socials_button {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #f3f4f6;
+    color: black;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+#toggle_socials_button:hover {
+    background-color: #d1d5db;
 }
 
 @keyframes appear{
